@@ -1,8 +1,8 @@
-US-001 AI Sentiment Analisys
+US-001 AI Sentiment Analysis
 
 As an authenticated application
 I want to send text messages to a configurable OpenAI-compatible LLM model and receive JSON responses that include an emotion score (pleasant | neutral | negative) and confidence level (0 - 1).
-So that I can embed intelligent sentimentware analisys in my product while retaining a complete audit trail of all exchanges.
+So that I can embed intelligent sentiment analysis in my product while retaining a complete audit trail of all exchanges.
 
 Description
 Adds a service layer that pulls BASE_URL, LLM_MODEL, LLM_API_TOKEN and API_TOKEN from environment variables, performs a chat/completions call, classifies the user text for sentiment, and returns a structured JSON payload.
